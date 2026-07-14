@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269468853627",
+    "project_id": "secoursdz",
+    "storage_bucket": "secoursdz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269468853627:android:a755280acdcaeb7d9d49de",
+        "android_client_info": {
+          "package_name": "com.secoursalgerie.secours_algerie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHEnAH8nugELBJ_IPXV3ueYrRH4DRtgP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
